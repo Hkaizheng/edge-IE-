@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<site-list version="11">
+  <created-by>
+    <tool>EdgeIEModeScript</tool>
+    <date-created>2026-06-03</date-created>
+  </created-by>
+  <site url="compat">
+    <compat-mode>Default</compat-mode>
+    <open-in>IE11</open-in>
+  </site>
+  <site url="www.accountboy.com">
+    <compat-mode>Default</compat-mode>
+    <open-in>IE11</open-in>
+  </site>
+</site-list>
